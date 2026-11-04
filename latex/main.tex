@@ -1,0 +1,152 @@
+\documentclass[article, 12pt, a4paper, oneside, brazil]{abntex2}
+
+% Codificação e fontes
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{indentfirst}
+
+% Pacotes úteis
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+
+% Citações e referências no padrão ABNT (sistema autor-data)
+\usepackage[alf]{abntex2cite}
+
+% Metadados
+\titulo{Visualização Computacional do Acervo de Literatura da Biblioteca Achille Bassi}
+\autor{Rodrigo de Freitas Lima}
+\data{2026}
+
+\begin{document}
+
+\maketitle
+
+% Opcional (a ABNT pede resumo e palavras-chave em artigos):
+% \begin{resumo}
+%   Texto do resumo.
+%   \textbf{Palavras-chave}: acervo; biblioteca; visualização de dados.
+% \end{resumo}
+
+\section{Introdução}
+
+A Biblioteca Achille Bassi é a biblioteca vinculada ao Instituto de Ciências Matemáticas e de Computação (ICMC). Inaugurada em 1971, juntamente à criação do ICMC, possui atualmente mais de 30 mil livros, disponíveis gratuitamente ao público. Apesar de a biblioteca ter em seu acervo um foco em livros didáticos e acadêmicos, voltados a auxiliar os alunos do ICMC em seus estudos, uma fração das obras disponíveis são livros de literatura e lazer \cite{icmc2026biblioteca}.
+
+Este trabalho propõe a criação de um conjunto de dados aberto que reúna informações sobre o acervo de literatura da biblioteca do ICMC, para a partir dele gerar uma série de visualizações, de forma a auxiliar o compreendimento da composição do acervo não didático da Biblioteca Achille Bassi.
+
+\section{Materiais e Métodos}
+
+\subsection{Materiais}
+
+Os dados do acervo da biblioteca foram coletados a partir do sistema Dedalus\footnote{Disponível em: \url{https://www.dedalus.usp.br}.}, que é utilizado para realizar buscas sobre o acervo de todas as bibliotecas da USP, incluindo a do ICMC. A partir do sistema, foram coletados o nome, o autor e o ISBN de cada livro da Biblioteca Achille Bassi.
+
+Para a coleta dos metadados, foram utilizadas cinco fontes diferentes, indicadas no Quadro~\ref{tab:fontes}.
+
+\begin{table}[htbp]
+  \caption{Fontes de metadados utilizadas}
+  \label{tab:fontes}
+  \centering
+  \begin{tabularx}{\textwidth}{|l|X|}
+    \hline
+    \textbf{Fonte} & \textbf{O que traz} \\
+    \hline
+    Open Library & Título original, ano da 1ª publicação, assuntos, sinopse \\
+    \hline
+    BrasilAPI ISBN & Editora, ano da edição e páginas \\
+    \hline
+    Wikidata & País do autor \\
+    \hline
+    Hardcover & Nota média e número de avaliações dos leitores \\
+    \hline
+    Google Books & Categorias, sinopse em português; editora, ano e páginas quando acha o próprio ISBN \\
+    \hline
+  \end{tabularx}
+  \fonte{Elaborado pelo autor.}
+\end{table}
+
+Em relação ao processamento dos materiais, foram utilizadas as ferramentas Jupyter Notebook\footnote{Disponível em: \url{https://jupyter.org/}.} e Google Colab\footnote{Disponível em: \url{https://colab.research.google.com/}.}. Todo o código utilizado está disponível abertamente no GitHub\footnote{Disponível em: \url{https://github.com/RodrigoLimaRFL/Biblioteca-ICMC-Literatura-Visualizacao}}
+
+\subsection{Métodos}
+
+\subsubsection{Montagem do Conjunto de Dados}
+
+Para obtenção dos dados do sistema Dedalus, foi realizado um web scraping do website. Foram coletados um total de 31.166 registros da biblioteca do ICMC. Para classificação dos livros de literatura e lazer, a biblioteca utiliza o prefixo ``L-'' em sua numeração interna, e portanto, para encontrar a fração do acervo de interesse deste trabalho, foram selecionados todos os itens cuja numeração começava com ``L-''. Com isso, foram obtidos 964 registros de título e autor, sendo que destes 81 não possuíam ISBN registrado no Dedalus. 
+
+Após a etapa de coleta do acervo, foram adicionados metadados a cada item do acervo, a partir das fontes da tabela \ref{tab:fontes}, feito automaticamente a partir de APIs. Entretanto, após essa etapa, muitos exemplares ficaram com metadados faltantes ou até mesmo incorretos, como no caso de Rumo ao Farol, de Virgina Wolff, publicado originalmente em 1927, mas a primeira publicação obtida da Open Library trazia o ano de 1985. Além disso, foi necessária uma normalização dos dados, ajustando termos em inglês para português e convertendo países extintos (como União Soviética) para seus nomes atuais. Assim, para realizar a correção dos metadados, foi realizado um ajuste manual com auxílio do modelo de LLM Claude Opus 5.5, e portanto pode conter erros. A tabela \ref{tab:ajuste_manual} traz informações sobre as modificações manuais. A tabela \ref{tab:resumo_dataset} informa a composição dos metadados do conjunto de dados.
+
+\begin{table}[htbp]
+    \caption{Ajustes manuais realizados no conjunto de dados}
+    \label{tab:ajuste_manual}
+    \centering
+    \begin{tabularx}{\textwidth}{|l|X|c|}
+        \hline
+        \textbf{Tipo de ajuste} & \textbf{Descrição}& \textbf{Quantidade de ajustes} \\
+        \hline Livros não encontrados & Livros que não foram encontrados em nenhuma das fontes de metadados, e portanto foram buscados na web & 97 livros (10,06\%) \\
+        \hline Normalização dos assuntos & Ajuste de termos em inglês para português, e unificação de termos similares & 1379 termos \\
+        \hline Gênero não informado & Adição do gênero literário quando não informado em nenhuma das fontes de metadados ou era informado apenas como um termo genérico como ``Ficção'' & 587 livros (60,89\%) \\
+        \hline País do autor incorreto & Ajuste de países extintos para seus nomes atuais, e autores com múltiplas nacionalidades ajustados para o país que são identificados como escritores, como Clarice Lispector no Brasil & 166 autores (25,98\%) \\
+        \hline Ano de publicação incorreto & Ajuste do ano de publicação para o ano da primeira publicação, quando foi identificado um ano incorreto & 10 livros (1,04\%) \\
+        \hline
+    \end{tabularx}
+    \fonte{Elaborado pelo autor.}
+\end{table}
+
+\begin{table}[htbp]
+    \caption{Resumo dos metadados do conjunto de dados gerado}
+    \label{tab:resumo_dataset}
+    \centering
+    \begin{tabularx}{\textwidth}{|l|X|c|}
+        \hline
+        \textbf{Metadado} & \textbf{Descrição} & \textbf{Quantidade (\%)} \\
+        \hline
+        \texttt{Título} & Título como consta no catálogo Dedalus & 100,0 \\
+        \hline
+        \texttt{Autor} & Autor principal, no formato ``Sobrenome, Nome''; vazio em coletâneas & 96,2 \\
+        \hline
+        \texttt{ISBN} & ISBN(s) do registro no catálogo & 91,6 \\
+        \hline
+        \texttt{editora} & Editora da edição (BrasilAPI, Google Books ou busca web) & 87,0 \\
+        \hline
+        \texttt{ano\_edicao} & Ano da edição do exemplar da biblioteca & 68,2 \\
+        \hline
+        \texttt{titulo\_original} & Título original da obra; para autores de língua portuguesa, o próprio título do catálogo & 76,6 \\
+        \hline
+        \texttt{ano\_1a\_publicacao} & Ano da primeira publicação da obra & 78,1 \\
+        \hline
+        \texttt{fonte\_ano\_1a} & Fonte do ano da 1ª publicação (Wikidata, Hardcover, Open Library ou manual) & 78,1 \\
+        \hline
+        \texttt{assuntos} & Assuntos das fontes, traduzidos e padronizados em português & 74,6 \\
+        \hline
+        \texttt{nota\_hardcover} & Nota média dos leitores no Hardcover (1 a 5) & 63,1 \\
+        \hline
+        \texttt{n\_avaliacoes\_hardcover} & Número de avaliações da obra no Hardcover & 70,9 \\
+        \hline
+        \texttt{paginas} & Número de páginas da edição & 84,4 \\
+        \hline
+        \texttt{sinopse} & Sinopse da obra (Google Books, BrasilAPI ou Open Library) & 76,6 \\
+        \hline
+        \texttt{genero} & Gêneros literários, deduzidos dos assuntos ou classificados manualmente & 100,0 \\
+        \hline
+        \texttt{genero\_manual} & Indica se o gênero foi classificado manualmente & 100,0 \\
+        \hline
+        \texttt{pais\_origem} & País de nacionalidade do autor (Wikidata, com conferência manual) & 94,2 \\
+        \hline
+        \texttt{origem\_dados} & Fontes que encontraram o livro e o método de busca (ISBN ou título/autor) & 96,9 \\
+        \hline
+        \texttt{dados\_do\_isbn\_fornecido} & Indica se os dados vieram do próprio ISBN do catálogo, e não de outra edição & 100,0 \\
+        \hline
+    \end{tabularx}
+    \fonte{Elaborado pelo autor.}
+\end{table}
+
+\section{Resultados}
+
+\section{Conclusão}
+
+\bibliography{sample}
+
+\end{document}
