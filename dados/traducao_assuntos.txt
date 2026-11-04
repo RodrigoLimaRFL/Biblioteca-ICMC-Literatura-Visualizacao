@@ -1,0 +1,1384 @@
+# Tradução dos assuntos (Open Library), categorias (Google Books) e categorias da busca web para pt-BR.
+# Formato: termo original (minúsculo) | termo em português | gêneros literários que o termo indica (separados por ;)
+# Termo em português vazio = descartado (listas de mais vendidos, prêmios, nível de leitura, códigos de catalogação...).
+# Termos equivalentes em inglês recebem o mesmo termo em português.
+18.06 anglo-american literature||
+869.3||
+abogadas afronorteamericanas|Advogadas afro-americanas|
+accidents|Acidentes|
+action & adventure|Ação e aventura|Aventura
+adolescence|Adolescência|
+adolescentes|Adolescentes|
+adoptees, fiction|Filhos adotivos|
+adult|Adulto|
+adultery|Adultério|
+adventure|Aventura|Aventura
+adventure and adventurers|Aventura|Aventura
+adventure and adventurers, fiction|Aventura|Aventura
+adventure fiction|Aventura|Aventura
+adventure stories|Aventura|Aventura
+adventure travel|Viagens de aventura|
+aeronautical engineers|Engenheiros aeronáuticos|
+aeronautics|Aeronáutica|
+aeronautics, biography|Aeronáutica|Biografia e memórias
+afghanistan|Afeganistão|
+africa, fiction|África|
+african american families|Famílias afro-americanas|
+african american women|Mulheres afro-americanas|
+african american women lawyers|Advogadas afro-americanas|
+african literature (portuguese)|Literatura africana de língua portuguesa|
+agatha christie|Agatha Christie|
+aging|Envelhecimento|
+aging in fiction|Envelhecimento|
+aging parents|Pais idosos|
+air mail service|Correio aéreo|
+air pilots|Pilotos de avião|
+alchemists|Alquimistas|
+alcoholics|Alcoólatras|
+alcoholism|Alcoolismo|
+alice (fictitious character : carroll), fiction|Alice (personagem)|
+allegories|Alegorias|
+almanacs, brazilian|Almanaques brasileiros|
+almanaque brasil|Almanaques brasileiros|
+ambigrams|Ambigramas|
+america|América|
+american authors|Autores norte-americanos|
+american fantasy fiction|Fantasia norte-americana|Fantasia
+american fiction|Ficção norte-americana|Ficção
+american fiction (fictional works by one author)|Ficção norte-americana|Ficção
+american literature|Literatura norte-americana|
+american literature, history and criticism, 19th century|Crítica literária|
+american novelists|Romancistas norte-americanos|
+american poetry, translations into foreign languages|Poesia norte-americana|Poesia
+american prose poems|Poesia norte-americana|Poesia
+american science fiction|Ficção científica norte-americana|Ficção científica
+american sea stories|Histórias do mar|Aventura
+american short stories|Contos norte-americanos|Contos
+americans|Norte-americanos|
+amerikanisches englisch|Inglês norte-americano|
+amerikanska forfattare|Autores norte-americanos|
+amnesiacs|Amnésia|
+amorality|Amoralidade|
+amours|Amores|
+anarchism|Anarquismo|
+anarquismo|Anarquismo|
+androids|Androides|
+anecdotes|Anedotas|Humor
+angela gennaro (fictitious character)|Angela Gennaro (personagem)|
+angels|Anjos|
+anglo-saxons|Anglo-saxões|
+animal drama|Animais|
+animals|Animais|
+anthropomorphism|Antropomorfismo|
+anti-catholicism|Anticatolicismo|
+anti-racism|Antirracismo|
+antimatter|Antimatéria|
+antiquarian booksellers|Livreiros antiquários|
+antiques & collectibles|Antiguidades e colecionáveis|
+antisemitism|Antissemitismo|
+antologia|Antologia|
+apaces|Apaches|
+apocalyptic fiction|Ficção apocalíptica|Ficção científica
+appearance (philosophy)|Aparência (filosofia)|
+apple computer, inc.|Apple|
+appreciation|Apreciação|
+arab-israeli conflict|Conflito árabe-israelense|
+archaeologists|Arqueólogos|
+architecture|Arquitetura|
+aristocracy|Aristocracia|
+aristocracy (social class)|Aristocracia|
+armenian americans|Armênio-americanos|
+art|Arte|
+art and dance|Arte|
+art patrons|Mecenas|
+art spiegelman|Art Spiegelman|
+arthur dent (fictitious character)|Arthur Dent (personagem)|
+artificial intelligence|Inteligência artificial|
+artists|Artistas|
+artists' illustrated books|Livros de artista|
+asian american|Ásio-americanos|
+asperger's syndrome|Síndrome de Asperger|
+assassination|Assassinato|
+assassins|Assassinos|
+assertiveness in women|Assertividade feminina|
+asteroids|Asteroides|
+astronauts|Astronautas|
+atheism|Ateísmo|
+attempted murder|Tentativa de homicídio|
+aufsatzsammlung|Coletânea de ensaios|Não ficção
+authors|Escritores|
+authors, american|Autores norte-americanos|
+authors, biography|Escritores|Biografia e memórias
+authors, brazilian|Autores brasileiros|
+authors, chilean|Autores chilenos|
+authors, colombian|Autores colombianos|
+authors, french|Autores franceses|
+authors, portuguese|Autores portugueses|
+authorship|Escrita|
+autism|Autismo|
+autobiographie|Autobiografia|Biografia e memórias
+autobiographies|Autobiografia|Biografia e memórias
+autobiography|Autobiografia|Biografia e memórias
+autor|Escritores|
+autores colombianos|Autores colombianos|
+aventures|Aventura|Aventura
+aversion therapy|Terapia de aversão|
+award:hugo_award=1973||
+award:hugo_award=novel||
+award:nebula_award=novel||
+aztecs|Astecas|
+bacteriologists|Bacteriologistas|
+bahia (brazil : state)|Bahia|
+ballot|Voto|
+bandes dessinées de science-fiction|História em quadrinhos|Quadrinhos;Ficção científica
+barcelona (spain)|Barcelona|
+baía (brazil)|Bahia|
+beethoven's fifth symphony|Quinta Sinfonia de Beethoven|
+beirut (lebanon)|Beirute|
+belane, nick (fictitious character), fiction|Nick Belane (personagem)|
+belletristische darstellung|Ficção|Ficção
+benefactors|Benfeitores|
+betrayal|Traição|
+bewährung|Provação|
+bible|Bíblia|
+bibliomania|Bibliomania|
+biblioteconomia (historia do livro)|História do livro|
+bildungsromans|Romance de formação|Romance
+biografi|Biografia|Biografia e memórias
+biografia|Biografia|Biografia e memórias
+biografía|Biografia|Biografia e memórias
+biographical fiction|Ficção biográfica|Ficção histórica
+biographies|Biografia|Biografia e memórias
+biography|Biografia|Biografia e memórias
+biography & autobiography|Biografia|Biografia e memórias
+biography & autobiography / business|Biografia|Biografia e memórias
+biological evolution|Evolução biológica|
+bird language|Linguagem dos pássaros|
+bishops|Bispos|
+black people|Negros|
+black women|Mulheres negras|
+blacks|Negros|
+blind|Cegueira|
+blindness|Cegueira|
+blood oaths|Pactos de sangue|
+boats and boating|Navegação|
+body, mind & spirit|Corpo, mente e espírito|Não ficção
+book industries and trade|Mercado editorial|
+books|Livros|
+books and reading|Livros e leitura|
+bounty hunters|Caçadores de recompensas|
+bourgeoisie|Burguesia|
+boycotts|Boicotes|
+boys|Meninos|
+brain|Cérebro|
+brainwashing|Lavagem cerebral|
+bram stoker award winner||
+brasiliansk litteratur|Literatura brasileira|
+brasilianska författare|Autores brasileiros|
+brazil|Brasil|
+brazil, fiction|Brasil|
+brazil, history|História do Brasil|
+brazilian almanacs|Almanaques brasileiros|
+brazilian authors|Autores brasileiros|
+brazilian fiction|Ficção brasileira|Ficção
+brazilian letters|Cartas brasileiras|
+brazilian literature|Literatura brasileira|
+brazilian love stories|Histórias de amor|Romântico
+brazilian novelists|Romancistas brasileiros|
+brazilian poetry|Poesia brasileira|Poesia
+brazilian prose literature|Prosa brasileira|
+brazilian romances|Histórias de amor|Romântico
+brazilian short stories|Contos brasileiros|Contos
+brazilian tales|Contos brasileiros|Contos
+brazilian wit and humor|Humor|Humor
+bribery|Suborno|
+british|Britânicos|
+british and irish drama (dramatic works by one author)|Teatro britânico|Teatro
+british and irish fiction (fictional works by one author)|Ficção britânica|Ficção
+british book of the year award winner||
+brothels|Bordéis|
+brothers|Irmãos|
+brothers and sisters|Irmãos|
+brothers, fiction|Irmãos|
+brown university|Universidade Brown|
+buch|Livros|
+buddhism|Budismo|
+bus terminals|Rodoviárias|
+bushido|Bushido|
+business & economics|Negócios e economia|Não ficção
+business & economics / general|Negócios e economia|Não ficção
+businessmen|Empresários|
+businesspeople|Empresários|
+caldas (ship)|Caldas (navio)|
+california, fiction|Califórnia|
+campaigns|Campanhas eleitorais|
+camps|Acampamentos|
+canadian authors|Autores canadenses|
+canadian fantasy fiction|Fantasia canadense|Fantasia
+canadian fiction (fictional works by one author)|Ficção canadense|Ficção
+canudos|Canudos|
+capital|Capital|
+capital punishment|Pena de morte|
+capitalism|Capitalismo|
+cartoons and comics|História em quadrinhos|Quadrinhos
+casas embrujadas|Casas mal-assombradas|Terror
+catatonia|Catatonia|
+catholic church|Igreja Católica|
+catholics|Católicos|
+cats|Gatos|
+caulfield, holden (fictitious character)|Holden Caulfield (personagem)|
+cementerios|Cemitérios|
+cemeteries|Cemitérios|
+censorship|Censura|
+chapbooks, brazilian|Literatura de cordel|Poesia
+chekhov, anton pavlovich, 1860-1904|Anton Tchekhov|
+chick lit|Chick lit|Romântico
+child and youth fiction|Ficção infantojuvenil|Infantojuvenil
+child rearing|Educação dos filhos|
+childhood|Infância|
+childhood and youth|Infância e juventude|
+children|Crianças|
+children of prisoners|Filhos de presos|
+children's books|Literatura infantil|Infantojuvenil
+children's books/ages 9-12 fiction|Ficção infantojuvenil|Infantojuvenil
+children's fiction|Ficção infantojuvenil|Infantojuvenil
+children's rights|Direitos da criança|
+children's stories|Ficção infantojuvenil|Infantojuvenil
+children's stories, english|Ficção infantojuvenil|Infantojuvenil
+china|China|
+choice|Escolhas|
+cholera|Cólera|
+christian fundamentalism|Fundamentalismo cristão|
+christian life|Vida cristã|
+christianity|Cristianismo|
+ciencia militar|Ciência militar|
+ciencia-ficción|Ficção científica|Ficção científica
+city and town life|Vida urbana|
+city council members|Vereadores|
+civil rights|Direitos civis|
+civilization|Civilização|
+civilization, ancient|Civilizações antigas|
+clans|Clãs|
+classic|Clássicos|
+classic fiction|Clássicos|
+classic literature|Clássicos|
+classical literature|Clássicos|
+classical mythology|Mitologia clássica|
+classics|Clássicos|
+clerks (retail trade)|Balconistas|
+cloning|Clonagem|
+cloning in fiction|Clonagem|
+cognitive dissonance|Dissonância cognitiva|
+collectionid:swleg||
+college students|Estudantes universitários|
+colombia|Colômbia|
+colombian authors|Autores colombianos|
+colombian novelists|Romancistas colombianos|
+comic books, strips|História em quadrinhos|Quadrinhos
+comic books, strips, etc.|História em quadrinhos|Quadrinhos
+comic science fiction|Ficção científica humorística|Ficção científica;Humor
+comics & graphic novels|História em quadrinhos|Quadrinhos
+comics & graphic novels, lgbtq+|História em quadrinhos LGBTQIA+|Quadrinhos
+coming of age|Amadurecimento|
+commandants|Comandantes|
+communal living|Vida comunitária|
+communism|Comunismo|
+communists|Comunistas|
+computer engineers|Engenheiros de computação|
+computer industry|Indústria de computadores|
+computer programming|Programação de computadores|
+computer programming, juvenile literature|Programação de computadores|
+computer security|Segurança da informação|
+computers|Computadores|
+concetration camp|Campos de concentração|
+conclusions||
+condiciones sociales|Condições sociais|
+conditions sociales|Condições sociais|
+conduct of life|Conduta de vida|
+conduct of life, fiction|Conduta de vida|
+conducta de vida|Conduta de vida|
+conflict of generations|Conflito de gerações|
+conflicto entre generaciones|Conflito de gerações|
+congo (brazzaville)|Congo|
+consciousness|Consciência|
+conspiracies|Conspirações|
+contemporary fantasy|Fantasia contemporânea|Fantasia
+contests|Competições|
+continental european drama (dramatic works by one author)|Teatro europeu|Teatro
+continental european fiction (fictional works by one author)|Ficção europeia|Ficção
+conto|Contos|Contos
+conto brasileiro|Contos brasileiros|Contos
+control (psychology)|Controle (psicologia)|
+cooking, mexican|Culinária mexicana|
+corrupción política|Corrupção política|
+country homes|Casas de campo|
+courage|Coragem|
+courage, fiction|Coragem|
+courtship|Namoro|
+cousins, fiction|Primos|
+crime, fiction|Crime|Policial
+crimes against|Crimes|
+criminals|Criminosos|
+criminals, fiction|Criminosos|
+criticism and interpretation|Crítica literária|
+criticism, interpretation|Crítica literária|
+cronica literaria|Crônicas|Crônicas
+cryptographers|Criptógrafos|
+cuentos brasileños|Contos brasileiros|Contos
+cuentos de amor brasileños|Histórias de amor|Contos;Romântico
+cuentos de guerra|Contos de guerra|Contos
+cuentos de terror|Contos de terror|Contos;Terror
+cullen, edward (fictitious character)|Edward Cullen (personagem)|
+culloden, battle of, scotland, 1746|Batalha de Culloden|
+cultural heritage|Patrimônio cultural|
+culture|Cultura|
+curiosities and wonders|Curiosidades|
+cyberspace|Ciberespaço|
+cyrano de bergerac, savinien, 1619-1655|Cyrano de Bergerac|
+czech drama|Teatro tcheco|Teatro
+czech fiction|Ficção tcheca|Ficção
+dance notation|Notação de dança|
+darth vader (fictitious character)|Darth Vader (personagem)|
+dead|Mortos|
+death|Morte|
+death row inmates|Condenados à morte|
+defectors|Desertores|
+dementia|Demência|
+dementors|Dementadores|
+demonic possession|Possessão demoníaca|Terror
+demonology|Demonologia|
+demons|Demônios|
+description and travel|Viagens|
+desertion|Deserção|
+detective|Ficção policial|Policial
+detective and mystery comic books, strips|História em quadrinhos|Quadrinhos;Policial
+detective and mystery stories|Ficção policial|Policial
+detective and mystery stories, brazilian|Ficção policial|Policial
+detective and mystery stories, english|Ficção policial|Policial
+devotional calendars|Calendários devocionais|
+dewey (cat)|Dewey (gato)|
+diary fiction|Romance em forma de diário|Romance
+dieting for women|Dietas|
+dinosaurs|Dinossauros|
+dissonance (psychology)|Dissonância cognitiva|
+dissonance cognitive|Dissonância cognitiva|
+domestic abuse|Violência doméstica|
+domestic fiction|Ficção doméstica|Romance
+dominance (psychology)|Dominação (psicologia)|
+dragons|Dragões|Fantasia
+drama|Teatro|Teatro
+drama inglés|Teatro inglês|Teatro
+dramatic production|Produção teatral|
+dreams|Sonhos|
+dune (imaginary place)|Duna (lugar imaginário)|
+dune (imaginary place), fiction|Duna (lugar imaginário)|
+dune (lugar imaginario)|Duna (lugar imaginário)|
+dutch literature|Literatura holandesa|
+dwarves|Anões|Fantasia
+dystopia|Distopia|Ficção científica
+dystopian|Distopia|Ficção científica
+dystopian fiction|Distopia|Ficção científica
+dystopian ya|Distopia|Ficção científica;Infantojuvenil
+dystopias|Distopia|Ficção científica
+early works to 1800|Obras anteriores a 1800|
+earth (planet)|Terra (planeta)|
+earth sciences|Ciências da Terra|
+eccentrics and eccentricities|Excentricidade|
+ecology|Ecologia|
+economic conditions|Condições econômicas|
+economics|Economia|
+economy|Economia|
+education|Educação|
+effect of human beings on|Impacto humano no ambiente|
+effects of war|Efeitos da guerra|
+egypt, fiction|Egito|
+einwanderer|Imigrantes|
+elecciones|Eleições|
+elecciones locales|Eleições municipais|
+elections|Eleições|
+elizabeth i, queen of england, 1533-1603, fiction|Elizabeth I|
+elves|Elfos|Fantasia
+emancipation|Emancipação|
+emotionally disturbed teenage boys|Adolescentes com transtornos emocionais|
+emotions|Emoções|
+employees|Funcionários|
+empresarios|Empresários|
+end of the world|Fim do mundo|
+england|Inglaterra|
+england, fiction|Inglaterra|
+english adventure stories|Aventura|Aventura
+english children's fiction|Ficção infantojuvenil|Infantojuvenil
+english drama|Teatro inglês|Teatro
+english fantasy fiction|Fantasia inglesa|Fantasia
+english fiction|Ficção inglesa|Ficção
+english horror tales|Terror|Terror
+english literature|Literatura inglesa|
+english literature: literary criticism|Crítica literária|
+english love stories|Histórias de amor|Romântico
+english picaresque literature|Romance picaresco|Romance
+english science fiction|Ficção científica inglesa|Ficção científica
+english translations||
+environmental conditions|Condições ambientais|
+environmental protection|Proteção ambiental|
+epic|Épico|
+epic fantasy|Fantasia épica|Fantasia
+epic fiction|Épico|
+epic literature|Épico|
+epidemics|Epidemias|
+esclavage|Escravidão|
+esposas|Esposas|
+ethics, ancient|Ética antiga|
+ethnic relations|Relações étnicas|
+evolutie|Evolução biológica|
+evolution|Evolução biológica|
+evolution (biology)|Evolução biológica|
+ex-convicts|Ex-presidiários|
+executions and executioners|Execuções|
+exhibitions|Exposições|
+exiles|Exilados|
+exploration|Exploração|
+fables, brazilian|Fábulas brasileiras|Contos
+faction|Facções|
+fairy tales|Contos de fadas|Contos;Fantasia
+families|Família|
+familjer|Família|
+family|Família|
+family & relationships|Família e relacionamentos|
+family life|Vida familiar|
+family violence|Violência doméstica|
+family, fiction|Família|
+fantasy|Fantasia|Fantasia
+fantasy & magic|Fantasia|Fantasia
+fantasy - epic|Fantasia épica|Fantasia
+fantasy - series|Fantasia|Fantasia
+fantasy fiction|Fantasia|Fantasia
+farmers|Agricultores|
+fashion|Moda|
+fate and fatalism|Destino e fatalismo|
+fathers and daughters|Pais e filhas|
+fathers and sons|Pais e filhos|
+fbi|FBI|
+female friendship|Amizade feminina|
+feminism|Feminismo|
+ficc ʹa o norueguesa|Ficção norueguesa|Ficção
+ficció histórica|Ficção histórica|Ficção histórica
+ficción|Ficção|Ficção
+ficción fantástica inglesa|Fantasia inglesa|Fantasia
+fiction|Ficção|Ficção
+fiction - fantasy|Fantasia|Fantasia
+fiction - general|Ficção|Ficção
+fiction - mystery/ detective|Ficção policial|Policial
+fiction / contemporary women|Ficção feminina contemporânea|Ficção
+fiction / fantasy / paranormal|Fantasia paranormal|Fantasia
+fiction / historical|Ficção histórica|Ficção histórica
+fiction / literary|Ficção literária|Ficção
+fiction / occult & supernatural|Sobrenatural|Terror
+fiction / romance / contemporary|Histórias de amor|Romântico
+fiction / suspense|Suspense|Suspense
+fiction / thrillers / historical|Suspense|Suspense;Ficção histórica
+fiction and related items / adventure / war and combat fiction|Ficção de guerra|Aventura
+fiction and related items / historical fiction|Ficção histórica|Ficção histórica
+fiction in english||
+fiction in spanish||
+fiction, biographical|Ficção biográfica|Ficção histórica
+fiction, christian, general|Ficção cristã|Ficção
+fiction, fantasy, epic|Fantasia épica|Fantasia
+fiction, fantasy, general|Fantasia|Fantasia
+fiction, general|Ficção|Ficção
+fiction, historical|Ficção histórica|Ficção histórica
+fiction, historical, general|Ficção histórica|Ficção histórica
+fiction, horror|Terror|Terror
+fiction, legal|Ficção jurídica|Suspense
+fiction, mystery & detective, general|Ficção policial|Policial
+fiction, mystery & detective, hard-boiled|Ficção policial noir|Policial
+fiction, mystery & detective, historical|Ficção policial|Policial;Ficção histórica
+fiction, occult & supernatural|Sobrenatural|Terror
+fiction, political|Ficção política|Ficção
+fiction, psychological|Ficção psicológica|Ficção
+fiction, religious|Ficção religiosa|Ficção
+fiction, romance, general|Histórias de amor|Romântico
+fiction, romance, historical, regency|Histórias de amor|Romântico;Ficção histórica
+fiction, satire|Sátira|Humor
+fiction, science fiction, action & adventure|Ficção científica|Ficção científica;Aventura
+fiction, science fiction, general|Ficção científica|Ficção científica
+fiction, science fiction, hard science fiction|Ficção científica hard|Ficção científica
+fiction, science fiction, military|Ficção científica militar|Ficção científica
+fiction, science fiction, space opera|Space opera|Ficção científica
+fiction, short stories (single author)|Contos|Contos
+fiction, suspense|Suspense|Suspense
+fiction, thrillers, general|Suspense|Suspense
+fiction, thrillers, suspense|Suspense|Suspense
+fiction, war & military|Ficção de guerra|Ficção
+fictional biography|Ficção biográfica|Ficção histórica
+fictional works|Ficção|Ficção
+fictitious character||
+ficção alemã|Ficção alemã|Ficção
+ficção brasileira|Ficção brasileira|Ficção
+ficção portuguesa|Ficção portuguesa|Ficção
+filosofia contempora nea|Filosofia contemporânea|Não ficção
+filosofia,|Filosofia|Não ficção
+first loves|Primeiro amor|
+flashback|Flashback|
+flying saucers|Discos voadores|
+food|Alimentação|
+for national curriculum key stage 4 & gcse||
+ford prefect (fictitious character)|Ford Prefect (personagem)|
+foreign language study|Estudo de línguas estrangeiras|
+forensic scientists|Peritos forenses|
+form:novel|Romance|Romance
+foster homes|Lares adotivos|
+foundlings|Crianças abandonadas|
+foundlings in literature|Crianças abandonadas|
+france|França|
+france in fiction|França|
+frankenstein (fictitious character)|Frankenstein (personagem)|
+frankenstein (fictitious character), fiction|Frankenstein (personagem)|
+frankenstein complex|Complexo de Frankenstein|
+frankenstein's monster (fictitious character)|Monstro de Frankenstein (personagem)|
+freemasons|Maçonaria|
+french authors|Autores franceses|
+french drama|Teatro francês|Teatro
+french fiction|Ficção francesa|Ficção
+french guinea|Guiné Francesa|
+french language|Língua francesa|
+french literature|Literatura francesa|
+french-canadian dialect|Francês canadense|
+friendship|Amizade|
+friendship, fiction|Amizade|
+future|Futuro|
+futurology|Futurologia|
+físicos|Físicos|
+gang rape|Estupro coletivo|
+gas chambers|Câmaras de gás|
+gay men|Homens gays|
+genealogy|Genealogia|
+general||
+genetic engineering|Engenharia genética|
+genetic engineering in fiction|Engenharia genética|
+genetic selection|Seleção genética|
+gennaro, angela (fictitious character), fiction|Angela Gennaro (personagem)|
+genre:gothic|Gótico|Terror
+genre:tragedy|Tragédia|
+geopolitics|Geopolítica|
+german||
+german fiction|Ficção alemã|Ficção
+german language|Língua alemã|
+german language books||
+german occupation|Ocupação alemã|
+giants (folklore)|Gigantes (folclore)|
+gifted persons|Superdotados|
+girls|Meninas|
+global warming|Aquecimento global|
+global warming in fiction|Aquecimento global|
+good and evil|Bem e mal|
+gothic & horror|Terror|Terror
+gothic revival|Gótico|Terror
+gothic revival (literature)|Gótico|Terror
+governors|Governadores|
+graphic novel|Romance gráfico|Quadrinhos
+graphic novels|Romance gráfico|Quadrinhos
+graphic novels - manga|Mangá|Quadrinhos
+graphic novels-manga|Mangá|Quadrinhos
+great_books_of_the_western_world||
+greed|Ganância|
+greek gods|Deuses gregos|
+greek mythology|Mitologia grega|
+guarani indians|Guaranis|
+guerra mundial i, 1914-1918|Primeira Guerra Mundial|
+guerre mondiale, 1914-1918|Primeira Guerra Mundial|
+guinea, history|História da Guiné|
+hackers|Hackers|
+half-tracks|Meias-lagartas (veículos)|
+han solo (fictitious character)|Han Solo (personagem)|
+happiness|Felicidade|
+haunted houses|Casas mal-assombradas|Terror
+hauskater|Gatos|
+heads of state|Chefes de Estado|
+health & fitness|Saúde e bem-estar|Não ficção
+heart of gold|Coração de Ouro (nave)|
+heisenbugs|Heisenbugs|
+heparin|Heparina|
+hercule poirot|Hercule Poirot (personagem)|
+high fantasy|Fantasia épica|Fantasia
+high school students|Estudantes do ensino médio|
+high schools|Ensino médio|
+histoire|História|
+histoire universelle|História universal|
+historia|História|
+historia universal|História universal|
+historias de amor|Histórias de amor|Romântico
+historical|Ficção histórica|Ficção histórica
+historical chronology|Cronologia histórica|
+historical fiction|Ficção histórica|Ficção histórica
+historical negationism|Negacionismo histórico|
+historical novel|Romance histórico|Ficção histórica;Romance
+history|História|
+history and criticism|Crítica literária|
+history of biblical events|História bíblica|
+history, modern|História moderna|
+história do livro|História do livro|
+hogwarts school of witchcraft and wizardry (imaginary organization)|Hogwarts (lugar imaginário)|
+hogwarts school of witchcraft and wizardry (imaginary organization), fiction|Hogwarts (lugar imaginário)|
+hogwarts school of witchcraft and wizardry (imaginary place)|Hogwarts (lugar imaginário)|
+hombre|Homens|
+homeless men|Moradores de rua|
+homosexuality|Homossexualidade|
+horror|Terror|Terror
+horror fiction|Terror|Terror
+horror short stories|Contos de terror|Contos;Terror
+horror stories|Terror|Terror
+horror tales|Terror|Terror
+hotelkeepers|Hoteleiros|
+hugo award winner||
+human beings|Seres humanos|
+human evolution|Evolução humana|
+human relationships|Relações humanas|
+human trafficking|Tráfico de pessoas|
+human-alien encounter|Contato com alienígenas|Ficção científica
+human-alien encounters|Contato com alienígenas|Ficção científica
+human-animal relationships|Relação entre humanos e animais|
+human-computer interaction|Interação humano-computador|
+humans|Seres humanos|
+humor|Humor|Humor
+humor (fiction)|Humor|Humor
+humorous fiction|Humor|Humor
+humorous stories|Humor|Humor
+humorous stories, brazilian|Humor|Humor
+humour|Humor|Humor
+hundred years' war, 1339-1453|Guerra dos Cem Anos|
+hyperspace|Hiperespaço|
+identity (psychology)|Identidade (psicologia)|
+identity, fiction|Identidade (psicologia)|
+illness|Doenças|
+illustrations|Ilustrações|
+imaginary places|Lugares imaginários|
+imaginary voyages|Viagens imaginárias|
+imaginary wars and battles|Guerras imaginárias|
+imagination & play|Imaginação e brincadeira|
+immigrants|Imigrantes|
+in literature||
+inc apple computer|Apple|
+incest|Incesto|
+indians of south america|Indígenas da América do Sul|
+indiens d'ame rique|Indígenas da América do Sul|
+infinite improbability drive|Gerador de improbabilidade infinita|
+inheritance and succession|Herança e sucessão|
+institutionalization|Institucionalização|
+insurance agents|Corretores de seguros|
+insurgency|Insurgência|
+inteligência emocional|Inteligência emocional|
+intelligence officers|Agentes de inteligência|
+interpersonal relations|Relações interpessoais|
+interpersonal relations, fiction|Relações interpessoais|
+interplanetary voyages|Viagens interplanetárias|Ficção científica
+interstellar communication|Comunicação interestelar|
+interstellar travel|Viagens interestelares|Ficção científica
+interviews|Entrevistas|
+intrige|Intriga|
+inventors|Inventores|
+investigation|Investigação|
+islands in literature|Ilhas|
+italian fiction|Ficção italiana|Ficção
+italians|Italianos|
+italy, fiction|Itália|
+jacen solo (fictitious character)|Jacen Solo (personagem)|
+jacobite rebellion, 1745-1746|Levante jacobita de 1745|
+jacobite rebellion, 1745-1746 in fiction|Levante jacobita de 1745|
+jade, mara (fictitious character), fiction|Mara Jade (personagem)|
+jails|Prisões|
+jaina solo (fictitious character)|Jaina Solo (personagem)|
+japan, fiction|Japão|
+japanese fiction|Ficção japonesa|Ficção
+jesus christ, fiction|Jesus Cristo|
+jewish families|Famílias judias|
+jewish men|Homens judeus|
+jewish men in fiction|Homens judeus|
+jews|Judeus|
+jews in fiction|Judeus|
+jews, fiction|Judeus|
+jews-netherlands|Judeus|
+journalists|Jornalistas|
+journeys|Jornadas|
+junge|Meninos|
+junior high school students|Estudantes do ensino fundamental|
+juvenile|Infantojuvenil|Infantojuvenil
+juvenile audience|Infantojuvenil|Infantojuvenil
+juvenile delinquents|Delinquência juvenil|
+juvenile fantasy fiction|Fantasia infantojuvenil|Fantasia;Infantojuvenil
+juvenile fiction|Ficção infantojuvenil|Infantojuvenil
+juvenile literature|Infantojuvenil|Infantojuvenil
+juvenile nonfiction|Não ficção infantojuvenil|Infantojuvenil;Não ficção
+juvenile works|Infantojuvenil|Infantojuvenil
+katzen|Gatos|
+kendo|Kendô|
+kenzie, patrick (fictitious character), fiction|Patrick Kenzie (personagem)|
+kidnapping|Sequestro|
+kids|Crianças|
+kinderbuch ab 10 jahren|Ficção infantojuvenil|Infantojuvenil
+kindle county (imaginary place)|Kindle County (lugar imaginário)|
+kindle county (imaginary place), fiction|Kindle County (lugar imaginário)|
+kings|Reis|
+kings and rulers|Reis|
+labyrinths|Labirintos|
+landlords|Senhorios|
+langdon, robert (personnage fictif)|Robert Langdon (personagem)|
+language and languages, study and teaching|Estudo de línguas estrangeiras|
+language arts & disciplines|Linguagem e linguística|Não ficção
+large type books||
+latin america|América Latina|
+latin american literature|Literatura latino-americana|
+latin american short stories|Contos latino-americanos|Contos
+latin fables|Fábulas latinas|
+lawyers|Advogados|
+lawyers, fiction|Advogados|
+leadership|Liderança|
+lebanese|Libaneses|
+legislators' spouses|Cônjuges de políticos|
+leia, princess (fictitious character), fiction|Princesa Leia (personagem)|
+lgbtq graphic novels|História em quadrinhos LGBTQIA+|Quadrinhos
+liberalism|Liberalismo|
+liberia, description and travel|Libéria|
+library staff picks||
+librettos|Libretos|Teatro
+life|Vida|
+life change events|Mudanças de vida|
+life on other planets|Vida em outros planetas|Ficção científica
+lisbon (portugal), fiction|Lisboa|
+lisbon (portugal), history|História de Lisboa|
+lispector, clarice, 1925-1977|Clarice Lispector|
+literary|Ficção literária|Ficção
+literary collections|Coletâneas literárias|
+literary criticism|Crítica literária|
+literary fiction|Ficção literária|Ficção
+literatura|Literatura|
+literatura alemã|Literatura alemã|
+literatura brasileira|Literatura brasileira|
+literatura portuguesa|Literatura portuguesa|
+literatura,|Literatura|
+literature|Literatura|
+livros (editoracao)|Editoração|
+livros (historia)|História do livro|
+livros (industria e comercio)|Mercado editorial|
+local elections|Eleições municipais|
+locus award winner||
+london (england), biography|Londres|Biografia e memórias
+loneliness|Solidão|
+long now manual for civilization||
+los angeles (calif.), fiction|Los Angeles|
+loss|Perda|
+love|Amor|
+love stories|Histórias de amor|Romântico
+love stories, english|Histórias de amor|Romântico
+loyalty oaths|Juramentos de lealdade|
+luke skywalker (fictitious character)|Luke Skywalker (personagem)|
+lust|Luxúria|
+machiavel, nicolas, 1469-1527. prince|O Príncipe (Maquiavel)|
+magic|Magia|Fantasia
+magic realism (literature)|Realismo mágico|Fantasia
+magic, fiction|Magia|Fantasia
+magical realism|Realismo mágico|Fantasia
+magicians|Magos|Fantasia
+magie|Magia|Fantasia
+man-woman relationships|Relacionamentos amorosos|
+man-woman relationships, fiction|Relacionamentos amorosos|
+management|Administração|Não ficção
+manners and customs|Usos e costumes|
+manners and customs, fiction|Usos e costumes|
+marital conflict in fiction|Conflitos conjugais|
+marriage|Casamento|
+married people|Casais|
+married women|Mulheres casadas|
+married women in fiction|Mulheres casadas|
+martial arts|Artes marciais|
+mate selection|Escolha do parceiro|
+mathematicians|Matemáticos|
+maturity|Maturidade|
+maya cosmology|Cosmologia maia|
+mayas|Maias|
+memory|Memória|
+memory holes|Buracos da memória|
+mentally ill|Doentes mentais|
+mesmerism|Mesmerismo|
+metamorphosis|Metamorfose|
+metanoia|Metanoia|
+meteors|Meteoros|
+mexican cuisine|Culinária mexicana|
+middle class|Classe média|
+middle earth (imaginary place)|Terra-média (lugar imaginário)|
+middle earth (imaginary place), fiction|Terra-média (lugar imaginário)|
+middle-aged men|Homens de meia-idade|
+middle-aged men in fiction|Homens de meia-idade|
+middle-aged women|Mulheres de meia-idade|
+military art and science|Ciência militar|
+military fiction|Ficção de guerra|Ficção
+military police|Polícia militar|
+minas gerais (brazil)|Minas Gerais|
+miscellanea|Miscelânea|
+missing persons|Pessoas desaparecidas|
+modern dance|Dança moderna|
+modern fiction|Ficção moderna|Ficção
+modern history|História moderna|
+modern literature|Literatura moderna|
+monograms|Monogramas|
+monsters|Monstros|
+monsters in fiction|Monstros|
+moral and ethical aspects|Aspectos éticos|
+moral and ethical aspects of science|Ética científica|
+morale politique|Ética política|
+mothers|Mães|
+mothers and sons|Mães e filhos|
+motion picture producers and directors|Cineastas|
+motion pictures|Cinema|
+movement notation|Notação de movimento|
+movie tie-in|Adaptação para o cinema|
+mozambican literature (portuguese)|Literatura moçambicana|
+mujeres casadas|Mulheres casadas|
+murder|Assassinato|
+music|Música|
+muslim girls|Meninas muçulmanas|
+mystery|Mistério|Policial
+mystery & detective - general|Ficção policial|Policial
+mystery and detective stories|Ficção policial|Policial
+mystery fiction|Ficção policial|Policial
+mystery thriller|Suspense|Suspense;Policial
+mysticism|Misticismo|
+mysticism, poetry|Misticismo|Poesia
+myth in literature|Mitologia|
+mythical animals|Criaturas míticas|Fantasia
+mythology|Mitologia|
+mœurs et coutumes|Usos e costumes|
+naivety|Ingenuidade|
+national book critics circle award winner||
+natural selection|Seleção natural|
+nature|Natureza|
+nature conservation|Conservação da natureza|
+nazi|Nazismo|
+nestlé smarties book prize winner||
+never-never land (imaginary place)|Terra do Nunca (lugar imaginário)|
+new list 20111231||
+new york (n.y.), fiction|Nova York|
+new york times bestseller||
+new york times reviewed||
+nihilism|Niilismo|
+niñez y juventud|Infância e juventude|
+nobel prize winners in fiction||
+noirs|Negros|
+nonfiction|Não ficção|Não ficção
+nostradamus, 1503-1566|Nostradamus|
+nouvelles portugaises|Contos portugueses|Contos
+novel|Romance|Romance
+novela|Romance|Romance
+novela histórica|Romance histórico|Ficção histórica;Romance
+novela psicológica|Romance psicológico|Romance
+novelas inglesas|Romance inglês|Romance
+novels|Romance|Romance
+nyt:advice-how-to-and-miscellaneous=2016-10-02||
+nyt:chapter-books=2008-11-02||
+nyt:chapter_books=2010-11-06||
+nyt:chapter_books=2011-10-01||
+nyt:childrens-middle-grade-hardcover=2017-09-10||
+nyt:combined-print-and-e-book-fiction=2023-09-17||
+nyt:combined-print-and-e-book-nonfiction=2024-09-29||
+nyt:hardcover_fiction=2011-07-30||
+nyt:hardcover_fiction=2011-12-31||
+nyt:mass_market_paperback=2011-06-04||
+nyt:mass_market_paperback=2011-08-20||
+nyt:paperback_books=2012-02-25||
+nyt:paperback_graphic_books=2011-09-17||
+nyt:series_books=2007-07-21||
+nyt:series_books=2008-03-15||
+nyt:series_books=2009-05-30||
+nyt:series_books=2010-08-21||
+nyt:series_books=2011-06-11||
+nyt:trade_fiction_paperback=2011-12-31||
+nyt:young-adult-paperback-monthly=2022-09-04||
+obi-wan kenobi (fictitious character)|Obi-Wan Kenobi (personagem)|
+occult|Ocultismo|
+officials and employees|Servidores públicos|
+older men|Idosos|
+open library staff picks||
+open_syllabus_project||
+oppression|Opressão|
+oratorios|Oratórios|
+oratório de santa maria egipcíaca|Oratório de Santa Maria Egipcíaca|
+orphans|Órfãos|
+outer space, fiction|Espaço sideral|Ficção científica
+outlaws|Foras da lei|
+ouvrages avant 1800|Obras anteriores a 1800|
+p.i.||
+painters|Pintores|
+pakistan, social conditions|Paquistão|
+palestine, fiction|Palestina|
+palestinian arabs|Palestinos|
+paradoxes|Paradoxos|
+paranormal fiction|Sobrenatural|Fantasia
+paranormal fiction suspense & thriller|Sobrenatural|Fantasia;Suspense
+parapsychology|Parapsicologia|
+pardons|Indultos|
+parties in fiction|Festas|
+partition of palestine (1947) fast (ocolc)fst01353948|Partilha da Palestina (1947)|
+pashhtuns|Pashtuns|
+passion|Paixão|
+passivity (psychology)|Passividade (psicologia)|
+patients|Pacientes|
+patrick kenzie (fictitious character)|Patrick Kenzie (personagem)|
+penal colonies|Colônias penais|
+people with mental disabilities|Pessoas com deficiência intelectual|
+performing arts|Artes cênicas|
+periodical editors|Editores de revistas|
+periodistas|Jornalistas|
+phenylketonuria|Fenilcetonúria|
+philosophy|Filosofia|Não ficção
+physicians' spouses|Cônjuges de médicos|
+physicists|Físicos|
+physicists in fiction|Físicos|
+pinocchio|Pinóquio (personagem)|
+pirates informatiques|Hackers|
+plague|Peste|
+poe, edgar allan, 1809-1849|Edgar Allan Poe|
+poesia lirica latina|Poesia lírica latina|Poesia
+poetas portugueses|Poetas portugueses|
+poetry|Poesia|Poesia
+poitiers, battle of, france, 1356|Batalha de Poitiers (1356)|
+political corruption|Corrupção política|
+political crimes and offenses|Crimes políticos|
+political fiction|Ficção política|Ficção
+political satire|Sátira política|Humor
+political science|Ciência política|Não ficção
+political science, early works to 1800|Ciência política|Não ficção
+politici|Políticos|
+politicians|Políticos|
+politics and government|Política e governo|
+politics in fiction|Política e governo|
+política y gobierno|Política e governo|
+poor families, fiction|Famílias pobres|
+poor girls|Meninas pobres|
+pop-up books|Livros pop-up|
+popular culture|Cultura popular|
+popular literature|Literatura popular|
+portraits|Retratos|
+portugal, fiction|Portugal|
+portugal, history|História de Portugal|
+portuguese||
+portuguese authors|Autores portugueses|
+portuguese fiction|Ficção portuguesa|Ficção
+portuguese fiction--translations into english|Ficção portuguesa|Ficção
+portuguese language|Língua portuguesa|
+portuguese language materials||
+portuguese novel and short story|Ficção portuguesa|Ficção
+portuguese poets|Poetas portugueses|
+portuguese short stories|Contos portugueses|Contos
+potter, harry (fictitious character), fiction|Harry Potter (personagem)|
+poverty|Pobreza|
+pq9697.l585 a7813 2012||
+pq9697.m18 q513 1998||
+precognition|Precognição|
+presidentes|Presidentes|
+presidents|Presidentes|
+presidents' spouses|Primeiras-damas|
+priests|Padres|
+princes|Príncipes|
+princess leia (fictitious character)|Princesa Leia (personagem)|
+prisons|Prisões|
+private investigator|Detetives particulares|Policial
+private investigators|Detetives particulares|Policial
+private investigators, fiction|Detetives particulares|Policial
+processions|Procissões|
+profecías (ocultismo)|Profecias|
+proofreading|Revisão de textos|
+prophecies|Profecias|
+prophecies (occult sciences)|Profecias|
+prophecies (occultism)|Profecias|
+prostitutes|Prostitutas|
+psicologia|Psicologia|Não ficção
+psychiatric hospitals|Hospitais psiquiátricos|
+psychological fiction|Ficção psicológica|Ficção
+psychological thriller|Suspense psicológico|Suspense
+psychological trauma|Trauma psicológico|
+psychology|Psicologia|Não ficção
+psychology / general|Psicologia|Não ficção
+psychology / social psychology|Psicologia social|Não ficção
+publishers and publishing|Mercado editorial|
+punk rock musicians|Músicos punk|
+quadriplegics|Tetraplégicos|
+quality of life|Qualidade de vida|
+queens|Rainhas|
+quests (expeditions)|Missões e jornadas|
+quill award winner||
+race discrimination|Discriminação racial|
+race identity|Identidade racial|
+race relations|Relações raciais|
+racism|Racismo|
+radio astronomy|Radioastronomia|
+readers||
+readers for new literates||
+reading level-grade 10||
+reading level-grade 11||
+reading level-grade 7||
+reading level-grade 8||
+reading level-grade 9||
+ready player one|Jogador Nº 1|
+reality television programs|Reality shows|
+rebellion|Rebelião|
+rebels|Rebeldes|
+redes sociais on-line|Redes sociais|
+refugees|Refugiados|
+regicides|Regicídio|
+regret|Arrependimento|
+religion|Religião|Não ficção
+religious|Religião|
+reminiscing in old age|Memórias da velhice|
+restaurants|Restaurantes|
+revenge|Vingança|
+reverse engineering|Engenharia reversa|
+reyes, reinas, soberanos|Reis|
+rhode island, fiction|Rhode Island|
+rick deckard (fictitious character)|Rick Deckard (personagem)|
+rio de janeiro|Rio de Janeiro|
+robots|Robôs|Ficção científica
+rodoviária do tietê (são paulo, brazil)|Rodoviária do Tietê|
+roman mythology|Mitologia romana|
+romance|Histórias de amor|Romântico
+romance brasileiro|Romance brasileiro|Romance
+romance languages|Línguas românicas|
+romance literature|Literatura em línguas românicas|
+romance português|Romance português|Romance
+romances|Histórias de amor|Romântico
+romans|Romance|Romance
+romans graphiques|Romance gráfico|Quadrinhos
+romans, nouvelles|Ficção|Ficção
+runaway children|Crianças fugitivas|
+runaway teenagers|Adolescentes fugitivos|
+runaway teenagers in literature|Adolescentes fugitivos|
+russia (federation), fiction|Rússia|
+russian fiction|Ficção russa|Ficção
+russian literature|Literatura russa|
+rédacteurs en chef|Editores de revistas|
+sagas|Sagas|
+sailors|Marinheiros|
+sakhalin|Sacalina|
+sakhalin (russia)|Sacalina|
+salinger, j. d. (jerome david), 1919-2010|J. D. Salinger|
+santos-dumont, alberto|Santos-Dumont|
+santos-dumont, alberto, 1873-1932|Santos-Dumont|
+school & education|Escola e educação|
+school stories|Histórias de escola|
+schools|Escolas|
+schools, fiction|Escolas|
+schwinn bicycles|Bicicletas Schwinn|
+sci-fi|Ficção científica|Ficção científica
+science|Ciência|Não ficção
+science and state|Ciência e Estado|
+science fiction|Ficção científica|Ficção científica
+science fiction & fantasy|Ficção científica e fantasia|Ficção científica;Fantasia
+science fiction comic books, strips|História em quadrinhos|Quadrinhos;Ficção científica
+science fiction, brazilian|Ficção científica brasileira|Ficção científica
+science politique|Ciência política|Não ficção
+science-fiction|Ficção científica|Ficção científica
+scientists|Cientistas|
+scientists, fiction|Cientistas|
+scotland|Escócia|
+scotland in fiction|Escócia|
+scottish children’s book award winner||
+sculpture|Escultura|
+se curite informatique|Segurança da informação|
+seca in literature|Seca|
+secret societies|Sociedades secretas|
+self-deception|Autoengano|
+self-growth|Desenvolvimento pessoal|Não ficção
+self-help|Autoajuda|Não ficção
+self-perception|Autopercepção|
+self-perception, fiction|Autopercepção|
+self-realization|Autorrealização|
+self-sacrifice|Autossacrifício|
+serial murderers|Assassinos em série|
+serial murders|Assassinos em série|
+serie:percy_jackson_and_the_olympians|Percy Jackson e os Olimpianos (série)|
+serie:the_heroes_of_olympus|Os Heróis do Olimpo (série)|
+series: twilight|Crepúsculo (série)|
+series:harry_potter|Harry Potter (série)|
+series:luz_e_escuridão|Luz e Escuridão (série)|
+series:twilight|Crepúsculo (série)|
+seven kingdoms (imaginary place)|Sete Reinos (lugar imaginário)|
+severe poverty|Pobreza extrema|
+sex addicts|Compulsão sexual|
+sex in literature|Sexo|
+sexual behavior|Comportamento sexual|
+sexual dominance and submission|Dominação e submissão sexual|
+shahada|Shahada|
+shakespeare, william, 1564-1616, adaptations|Adaptações de Shakespeare|
+shepherds|Pastores|
+sherlock holmes (fictitious character)|Sherlock Holmes (personagem)|
+shipwreck survival|Sobrevivência a naufrágios|
+shipwreck victims|Náufragos|
+shipwrecks|Naufrágios|
+short stories|Contos|Contos
+short stories, brazilian|Contos brasileiros|Contos
+siege of lisbon (portugal : 1147) fast (ocolc)fst01354847|Cerco de Lisboa (1147)|
+sieges|Cercos militares|
+signes et symboles|Signos e símbolos|
+single women|Mulheres solteiras|
+sisters|Irmãs|
+skywalker, luke (fictitious character), fiction|Luke Skywalker (personagem)|
+slave insurrections|Revoltas de escravizados|
+slave trade|Tráfico de escravizados|
+slaveholders|Senhores de escravizados|
+slavery|Escravidão|
+slaves|Escravizados|
+slums|Favelas|
+smear campaigns|Campanhas difamatórias|
+social classes|Classes sociais|
+social conditions|Condições sociais|
+social life and customers|Usos e costumes|
+social life and customs|Usos e costumes|
+social problems|Problemas sociais|
+social science|Ciências sociais|Não ficção
+social science / sociology / general|Sociologia|Não ficção
+socialism|Socialismo|
+sociology|Sociologia|Não ficção
+sofas|Sofás|
+solo, han (fictitious character), fiction|Han Solo (personagem)|
+solo, jacen (fictitious character), fiction|Jacen Solo (personagem)|
+songs and music|Música|
+soul|Alma|
+sound recording executives and producers|Produtores musicais|
+sources||
+south america, fiction|América do Sul|
+space and time|Espaço e tempo|
+space and time in fiction|Espaço e tempo|
+space colonies|Colônias espaciais|Ficção científica
+space flight|Voo espacial|
+space opera|Space opera|Ficção científica
+space vehicles|Naves espaciais|
+space warfare|Guerra espacial|Ficção científica
+space warfare in fiction|Guerra espacial|Ficção científica
+spain civil war, 1936-1939|Guerra Civil Espanhola|
+spanish fiction|Ficção espanhola|Ficção
+spanish language books||
+spanish language materials||
+special forces (military science)|Forças especiais|
+specimens||
+spinal meningitis|Meningite|
+sprawl trilogy|Trilogia do Sprawl|
+spy stories|Espionagem|Suspense
+stage history|História do teatro|
+star wars|Star Wars|
+star wars fiction|Star Wars|Ficção científica
+starvation|Fome|
+sting operations|Operações policiais disfarçadas|
+stonewall book awards||
+street music and musicians|Músicos de rua|
+street musicians|Músicos de rua|
+study and teaching|Ensino|
+suburban life|Vida no subúrbio|
+success|Sucesso|
+succession|Herança e sucessão|
+sucesso nos negocios|Sucesso nos negócios|Não ficção
+sufism|Sufismo|
+suicide victims|Suicídio|
+suicide victims in fiction|Suicídio|
+supercomputers|Supercomputadores|
+supernatural|Sobrenatural|Fantasia
+surgery|Cirurgia|
+surveillance|Vigilância|
+survival|Sobrevivência|
+survival (after airplane accidents, shipwrecks, etc.)|Sobrevivência|
+survival after airplane accidents, shipwrecks|Sobrevivência|
+survival, fiction|Sobrevivência|
+suspense|Suspense|Suspense
+suspense & thriller|Suspense|Suspense
+suspense fiction|Suspense|Suspense
+swiss guard|Guarda Suíça|
+swordplay|Esgrima|
+swordsmen|Espadachins|
+tajiks|Tadjiques|
+tales, brazilian|Contos brasileiros|Contos
+taliban|Talibã|
+tango (dance)|Tango|
+teatro (literatura)|Teatro|Teatro
+techno-thriller|Tecnothriller|Suspense
+technological innovations|Inovações tecnológicas|
+technological unemployment|Desemprego tecnológico|
+technology|Tecnologia|
+technology & engineering|Tecnologia e engenharia|Não ficção
+technology & engineering / general|Tecnologia e engenharia|Não ficção
+technology and civilization|Tecnologia e sociedade|
+teen & young adult fiction|Ficção juvenil|Infantojuvenil
+teen & young adult historical fiction|Ficção juvenil|Infantojuvenil;Ficção histórica
+teen & young adult social issues|Ficção juvenil|Infantojuvenil
+teenage boys|Adolescentes|
+teenagers|Adolescentes|
+teens|Adolescentes|
+television programs|Programas de televisão|
+terrorists|Terroristas|
+texts||
+the ashes|As Cinzas|
+the elder wand|Varinha das Varinhas|
+the future|Futuro|
+the lord of the rings|O Senhor dos Anéis|
+the thrawn trilogy|Trilogia Thrawn|
+thoughtcrime|Crimideia|
+thriller|Suspense|Suspense
+thrillers|Suspense|Suspense
+time travel|Viagem no tempo|Ficção científica
+timothy zahn|Timothy Zahn|
+totalitarianism|Totalitarismo|
+toy and movable books|Livros-brinquedo|
+traitors|Traidores|
+translations into english||
+translations into french||
+translations into indonesian||
+translations into italian||
+translations into papiamentu||
+translations into russian||
+translations into vietnamese||
+translations into yiddish||
+travel|Viagens|
+trials|Julgamentos|
+trilogy of four|Trilogia em quatro partes|
+twenty-first century|Século XXI|
+twins|Gêmeos|
+umwelt|Meio ambiente|
+uncles, fiction|Tios|
+unintended consequences|Consequências não intencionais|
+utopias|Utopias|
+values|Valores|
+vampires|Vampiros|Fantasia
+vampires, fiction|Vampiros|Fantasia
+vampiros|Vampiros|Fantasia
+vejez|Velhice|
+venganza|Vingança|
+verborgen|Segredos|
+verschollenheit|Pessoas desaparecidas|
+veterans|Veteranos de guerra|
+victor frankenstein (fictitious character)|Victor Frankenstein (personagem)|
+vida familiar|Vida familiar|
+vidas secas (ramos, graciliano)|Vidas secas (Graciliano Ramos)|
+vie sur les autres planètes|Vida em outros planetas|Ficção científica
+vietnamese language books||
+vigilantes|Justiceiros|
+violence|Violência|
+violence against|Violência|
+virginity|Virgindade|
+virtual reality|Realidade virtual|
+viudas|Viúvas|
+vocational guidance|Orientação vocacional|
+vogons|Vogons|
+voyages and travels|Viagens|
+voyages dans l'espace|Viagens interplanetárias|Ficção científica
+waisenkind|Órfãos|
+wald|Floresta|
+walking contests|Competições de caminhada|
+war|Guerra|
+war victims|Vítimas de guerra|
+war, fiction|Guerra|
+warlocks|Bruxos|Fantasia
+washington (d.c.)|Washington|
+webmasters|Webmasters|
+well-being|Bem-estar|
+wereldgeschiedenis|História universal|
+werewolves|Lobisomens|Fantasia
+wettkampf|Competições|
+whales|Baleias|
+whaling|Caça às baleias|
+widowers|Viúvos|
+wiederbelebung|Ressurreição|
+wild|Natureza selvagem|
+wit and humour|Humor|Humor
+witches and warlocks|Bruxos|Fantasia
+wizards|Bruxos|Fantasia
+wizards, fiction|Bruxos|Fantasia
+women|Mulheres|
+women civil rights workers|Ativistas de direitos civis|
+women computer programmers|Programadoras|
+women cooks|Cozinheiras|
+women heroes|Heroínas|
+women scientists|Cientistas mulheres|
+women slaves|Mulheres escravizadas|
+women, education|Educação de mulheres|
+world history|História universal|
+world war i, 1914-1918|Primeira Guerra Mundial|
+world war, 1914-1918|Primeira Guerra Mundial|
+world war, 1939-1945|Segunda Guerra Mundial|
+ww2|Segunda Guerra Mundial|
+xenophobia|Xenofobia|
+ya|Jovem adulto|Infantojuvenil
+young adult|Jovem adulto|Infantojuvenil
+young adult fiction|Jovem adulto|Infantojuvenil
+young men|Rapazes|
+young men in fiction|Rapazes|
+young women|Moças|
+youth|Juventude|
+youth's writings|Escritos de jovens autores|
+youthfulness|Juventude|
+youths' writings|Escritos de jovens autores|
+zoey redbird (fictitious character)|Zoey Redbird (personagem)|
+économie politique|Economia política|
+ökologie|Ecologia|
+# --- categorias da busca web (já em português): padronizadas com os termos acima ---
+novela de cavalaria medieval|Novela de cavalaria|Romance;Aventura
+administração|Administração|Não ficção
+sustentabilidade|Sustentabilidade|
+filme (dvd)|Filme (DVD)|
+filosofia|Filosofia|Não ficção
+divulgação científica|Divulgação científica|Não ficção
+história alternativa|História alternativa|Ficção científica
+história|História|
+contos|Contos|Contos
+fantasia|Fantasia|Fantasia
+relatos reais|Relatos reais|Não ficção
+não ficção|Não ficção|Não ficção
+crônicas|Crônicas|Crônicas
+reflexão|Reflexão|
+esoterismo|Esoterismo|Não ficção
+calendário maia|Calendário maia|
+história do livro e das bibliotecas|História do livro|Não ficção
+autobiografia|Autobiografia|Biografia e memórias
+finanças|Finanças|Não ficção
+romance histórico|Romance histórico|Ficção histórica;Romance
+biografia infantojuvenil|Biografia|Biografia e memórias;Infantojuvenil
+religião|Religião|Não ficção
+crítica|Crítica|
+romance|Romance|Romance
+ficção científica brasileira|Ficção científica brasileira|Ficção científica
+história em quadrinhos|História em quadrinhos|Quadrinhos
+ciência|Ciência|Não ficção
+biologia|Biologia|
+ficção científica|Ficção científica|Ficção científica
+romance russo|Romance russo|Romance
+contos policiais|Contos policiais|Contos;Policial
+feminismo|Feminismo|
+romance policial|Romance policial|Romance;Policial
+biografia|Biografia|Biografia e memórias
+relato autobiográfico|Autobiografia|Biografia e memórias
+mercado editorial|Mercado editorial|
+estudos lgbtqia+|Estudos LGBTQIA+|
+romance brasileiro|Romance brasileiro|Romance
+mitologia|Mitologia|
+antropologia|Antropologia|Não ficção
+biologia evolutiva|Evolução biológica|
+autoajuda|Autoajuda|Não ficção
+psicologia|Psicologia|Não ficção
+educação dos filhos|Educação dos filhos|Não ficção
+espiritismo|Espiritismo|
+romance mediúnico|Romance espírita|Romance
+romance português|Romance português|Romance
+poesia|Poesia|Poesia
+reportagem|Reportagem|Não ficção
+tecnologia|Tecnologia|
+espiritualidade|Espiritualidade|Não ficção
+meditação|Meditação|
+inovação|Inovação|
+terror|Terror|Terror
+romance italiano|Romance italiano|Romance
+romance norte-americano|Romance norte-americano|Romance
+romance francês|Romance francês|Romance
+romance autobiográfico|Romance autobiográfico|Romance
+guerra|Guerra|
+artes marciais|Artes marciais|
+poesia israelense|Poesia israelense|Poesia
+relato de viagem|Relato de viagem|Não ficção
+contos russos|Contos russos|Contos
+arte|Arte|
+matemática|Matemática|
+humor|Humor|Humor
