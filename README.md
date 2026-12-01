@@ -2,23 +2,39 @@
 
 Site da entrega 2 do projeto de Visualização Computacional (SCC0252, ICMC-USP). Ele mostra as 947 obras da coleção de literatura e lazer da Biblioteca Achille Bassi em visões coordenadas: uma seleção ou um filtro feito em qualquer visão atualiza todas as outras.
 
-Os dados vêm do conjunto [RodrigoLimaRFL/acervo-literatura-icmc](https://huggingface.co/datasets/RodrigoLimaRFL/acervo-literatura-icmc), já processados e embutidos na pasta `dados/`.
+Os dados vêm do conjunto [RodrigoLimaRFL/acervo-literatura-icmc](https://huggingface.co/datasets/RodrigoLimaRFL/acervo-literatura-icmc) no Hugging Face. Eles não estão no repositório: o script `gerar_dados.py` baixa o dataset e prepara os arquivos que o site usa.
 
 ## Como rodar
 
-O site é estático. Não precisa instalar nada nem ter internet.
+### 1. Gerar os dados (uma vez)
 
-**Opção 1: duplo clique.** Abra o arquivo `index.html` no navegador (Chrome, Edge ou Firefox atualizados).
-
-**Opção 2: servidor local**, caso o navegador bloqueie scripts de arquivos locais:
+Requer Python 3.10 ou mais novo e internet: o script baixa o dataset do Hugging Face e os contornos dos países ([world-atlas](https://github.com/topojson/world-atlas)).
 
 ```bash
-python -m http.server 8000
+pip install -r requirements.txt
+python gerar_dados.py
 ```
 
-Rode o comando dentro desta pasta e acesse <http://localhost:8000>.
+Leva cerca de um minuto, por causa do t-SNE. O script cria a pasta `site/dados/` com seis arquivos:
 
-**Opção 3: GitHub Pages.** Com estes arquivos na raiz do repositório (ou numa pasta `docs/`), ative em *Settings → Pages → Deploy from a branch*.
+- `base.js`, com as obras;
+- `mundo.js`, com o mapa;
+- `tsne.js`, `treemap.js`, `rede.js` e `matriz.js`, com os dados das abas.
+
+Para gerar de novo só os dados de uma aba, passe o nome dela: `python gerar_dados.py rede`. Os avisos do `joblib` sobre o número de núcleos da CPU podem ser ignorados.
+
+### 2. Abrir o site
+
+Depois disso o site não precisa de internet: o D3 está em `site/lib/`.
+
+- **Duplo clique** em `site/index.html` (Chrome, Edge ou Firefox atualizados), ou
+- **servidor local**, caso o navegador bloqueie scripts de arquivos locais. Na raiz do repositório, rode o comando abaixo e acesse <http://localhost:8000>:
+
+  ```bash
+  python -m http.server 8000 --directory site
+  ```
+
+Se `site/dados/` não existir, a página abre sem nenhuma visualização: volte ao passo 1.
 
 **Tamanho da tela:** use uma janela com pelo menos **1280 px de largura**, assim as seis visões da página principal cabem numa tela só. Abaixo de 1200 px elas se empilham e a página passa a rolar.
 
@@ -53,17 +69,19 @@ As abas usam o mesmo filtro geral da página principal: um filtro ligado numa ab
 ## Estrutura dos arquivos
 
 ```
-index.html          página e ordem dos scripts
-estilo.css          estilo comum
-js/estado.js        filtro geral e destaque, compartilhados por todas as visões
-js/ui.js            dica (tooltip), medidas e formatação em pt-BR
-js/app.js           abas, montagem das visões e resumo dos filtros
-js/visoes/*.js      uma visão por arquivo
-lib/                D3 7.8.5 e topojson-client 3.1.0 (cópias locais)
-dados/*.js          dados prontos: obras (base.js), contornos dos países (mundo.js) e dados das abas
+gerar_dados.py              gera site/dados/ a partir do dataset (python gerar_dados.py [aba ...])
+requirements.txt            dependências do gerar_dados.py
+preparo/base.py             base de obras: remoção de duplicatas, gênero principal, país, década
+preparo/tsne.py ...         dados de cada aba (t-SNE, treemap, rede e matriz de autores)
+site/index.html             página e ordem dos scripts
+site/estilo.css             estilo comum
+site/js/estado.js           filtro geral e destaque, compartilhados por todas as visões
+site/js/ui.js               dica (tooltip), medidas e formatação em pt-BR
+site/js/app.js              abas, montagem das visões e resumo dos filtros
+site/js/visoes/*.js         uma visão por arquivo
+site/lib/                   D3 7.8.5 e topojson-client 3.1.0 (cópias locais)
+site/dados/                 gerado pelo passo 1 (não versionado)
 ```
-
-Os arquivos em `dados/` são gerados pelo script `gerar_dados.py` do projeto completo, a partir do dataset no Hugging Face. Para mudar os dados, rode o script de novo; não edite esses arquivos à mão.
 
 ## Créditos
 
