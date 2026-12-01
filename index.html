@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acervo de literatura do ICMC</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Acervo de literatura da Biblioteca do ICMC</h1>
+  <nav id="abas">
+    <button data-aba="principal" class="ativa">Visão geral</button>
+    <button data-aba="tsne">Mapa semântico</button>
+    <button data-aba="treemap">Gêneros e assuntos</button>
+    <button data-aba="rede">Rede de autores</button>
+    <button data-aba="matriz">Matriz e notas</button>
+  </nav>
+  <div id="resumo">
+    <span id="contagem"></span>
+    <span id="chips"></span>
+    <button id="limpar" type="button">Limpar filtros</button>
+  </div>
+</header>
+
+<main>
+  <section id="aba-principal" class="aba ativa">
+    <div class="coluna estreita">
+      <div id="v-consulta" class="visao"></div>
+      <div id="v-generos" class="visao"></div>
+    </div>
+    <div class="coluna larga">
+      <div id="v-tempo" class="visao"></div>
+      <div id="v-mapa" class="visao"></div>
+    </div>
+    <div class="coluna media">
+      <div id="v-dispersao" class="visao"></div>
+      <div id="v-lista" class="visao"></div>
+    </div>
+  </section>
+  <section id="aba-tsne" class="aba"><div id="v-tsne" class="visao cheia"></div></section>
+  <section id="aba-treemap" class="aba"><div id="v-treemap" class="visao cheia"></div></section>
+  <section id="aba-rede" class="aba"><div id="v-rede" class="visao cheia"></div></section>
+  <section id="aba-matriz" class="aba"><div id="v-matriz" class="visao cheia"></div></section>
+</main>
+
+<div id="dica" role="tooltip"></div>
+
+<!-- bibliotecas locais: o site funciona sem internet (D3 7.8.5 e topojson-client 3.1.0) -->
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+
+<script src="dados/base.js"></script>
+<script src="dados/mundo.js"></script>
+<script src="dados/tsne.js"></script>
+<script src="dados/treemap.js"></script>
+<script src="dados/rede.js"></script>
+<script src="dados/matriz.js"></script>
+
+<script src="js/estado.js"></script>
+<script src="js/ui.js"></script>
+
+<script src="js/visoes/consulta.js"></script>
+<script src="js/visoes/generos.js"></script>
+<script src="js/visoes/tempo.js"></script>
+<script src="js/visoes/mapa.js"></script>
+<script src="js/visoes/dispersao.js"></script>
+<script src="js/visoes/lista.js"></script>
+<script src="js/visoes/tsne.js"></script>
+<script src="js/visoes/treemap.js"></script>
+<script src="js/visoes/rede.js"></script>
+<script src="js/visoes/matriz.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+</html>

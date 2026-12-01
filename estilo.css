@@ -1,0 +1,62 @@
+:root {
+  --fundo: #f6f6f4;
+  --painel: #ffffff;
+  --borda: #d9d9d6;
+  --texto: #222222;
+  --suave: #6b6b6b;
+  --apagado: #ececea;        /* obras/grupos fora do filtro (mais claro que o cinza de Indeterminado) */
+  --destaque: #000000;       /* contorno do que está sob o mouse: 2,5px */
+  --selecao: #333333;        /* contorno do que está selecionado: 2px */
+  --fonte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { font: 13px/1.35 var(--fonte); color: var(--texto); background: var(--fundo); display: flex; flex-direction: column; }
+
+/* cabeçalho de altura fixa: os chips rolam na horizontal em vez de empurrar as visões para baixo */
+header { display: flex; align-items: center; gap: 16px; height: 46px; flex: 0 0 auto; padding: 0 14px; background: var(--painel); border-bottom: 1px solid var(--borda); }
+header h1 { font-size: 16px; margin: 0; font-weight: 600; white-space: nowrap; }
+#abas { display: flex; gap: 4px; flex: 0 0 auto; }
+#abas button, #limpar { font: inherit; padding: 4px 10px; border: 1px solid var(--borda); background: var(--painel); border-radius: 4px; cursor: pointer; white-space: nowrap; }
+#abas button.ativa { background: var(--texto); color: #fff; border-color: var(--texto); }
+#limpar:disabled { opacity: .45; cursor: default; }
+#resumo { margin-left: auto; display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1 1 auto; justify-content: flex-end; }
+#contagem { font-weight: 600; white-space: nowrap; }
+#chips { display: flex; justify-content: flex-start; gap: 6px; overflow-x: auto; min-width: 0; scrollbar-width: thin; }
+.chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 10px; background: #eceae4; font-size: 12px; white-space: nowrap; max-width: 260px; }
+.chip > span { overflow: hidden; text-overflow: ellipsis; }
+.chip button { border: 0; background: none; cursor: pointer; padding: 0; font-size: 13px; line-height: 1; color: var(--suave); }
+
+main { flex: 1; min-height: 0; padding: 10px; }
+.aba { display: none; height: 100%; gap: 10px; }
+.aba.ativa { display: flex; }
+.coluna { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.coluna.estreita { flex: 0 0 clamp(240px, 19vw, 300px); }
+.coluna.larga { flex: 1 1 auto; min-width: 420px; }
+.coluna.media { flex: 0 0 clamp(340px, 30vw, 460px); }
+
+/* cada visão: título, notas e um div.corpo (UI.corpo) que ocupa o resto */
+.visao { background: var(--painel); border: 1px solid var(--borda); border-radius: 6px; padding: 8px 10px; min-height: 0; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.visao > .corpo { flex: 1 1 auto; min-height: 0; position: relative; }
+.coluna .visao { flex: 1 1 0; }
+#v-consulta { flex: 0 0 auto; }
+.visao.cheia { flex: 1; height: 100%; }
+.visao h2 { font-size: 13px; margin: 0 0 4px; font-weight: 600; }
+.visao .nota-visao { color: var(--suave); font-size: 11px; }
+
+/* até 1366px o título sai do cabeçalho para sobrar espaço aos chips dos filtros */
+@media (max-width: 1366px) { header h1 { display: none; } }
+
+/* telas estreitas (projetor 1280px, notebook): a página principal vira rolável, com as colunas empilhadas */
+@media (max-width: 1200px) {
+  body { height: auto; min-height: 100%; }
+  header { height: auto; flex-wrap: wrap; padding: 6px 10px; }
+  #aba-principal.ativa { flex-direction: column; height: auto; }
+  #aba-principal .coluna { flex: 0 0 auto; min-width: 0; }
+  #aba-principal .coluna .visao { flex: 0 0 auto; height: 380px; }
+  #aba-principal #v-consulta { height: auto; }
+  .aba:not(#aba-principal) { height: calc(100vh - 90px); }
+}
+
+#dica { position: fixed; pointer-events: none; z-index: 10; display: none; max-width: 320px; padding: 6px 8px; background: rgba(255,255,255,.97); border: 1px solid var(--borda); border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.12); font-size: 12px; }
