@@ -32,6 +32,8 @@ Leva cerca de um minuto, por causa do t-SNE. O script grava em `dados/` seis arq
 - `mundo.js`, com o mapa;
 - `tsne.js`, `treemap.js`, `rede.js` e `matriz.js`, com os dados das abas.
 
+Com versões das bibliotecas diferentes das usadas no projeto (pandas 2.2, scikit-learn 1.6), as posições do mapa semântico mudam um pouco, porque o t-SNE muda entre versões do scikit-learn; os demais dados saem iguais.
+
 Para gerar só os dados de uma aba, passe o nome dela: `python gerar_dados.py rede`. Os avisos do `joblib` sobre o número de núcleos da CPU podem ser ignorados. Se `dados/base.js` não existir, a página abre sem nenhuma visualização.
 
 **Tamanho da tela:** use uma janela com pelo menos **1280 px de largura**, assim as seis visões da página principal cabem numa tela só. Abaixo de 1200 px elas se empilham e a página passa a rolar.
